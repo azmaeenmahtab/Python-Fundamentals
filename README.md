@@ -70,3 +70,8 @@ Built a console-based calculator that supports:
 6. Create a function to return the current date and time. 
 7. Create a calculator using separate functions for each operation. 
 8. Create a function to search for a user by ID. 
+
+
+
+
+### Day 5 — Error Handling, File Handling, and JSON  - Started - 11/30/2026 (day_05.py)
