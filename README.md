@@ -74,4 +74,31 @@ Built a console-based calculator that supports:
 
 
 
-### Day 5 — Error Handling, File Handling, and JSON  - Started - 11/30/2026 (day_05.py)
+### Day 5 — Error Handling, File Handling, and JSON  - Completed - 11/30/2026 (day_05.py)
+#### Learned -
+1. Exception Handling 
+2. File Handling
+3. JSON Handling
+
+#### Implemented -
+
+Exception Handling -
+1. Handle invalid number inputs. 
+2. Handle division by zero. 
+3. Handle missing dictionary keys. 
+4. Handle invalid menu selections. 
+5. Prevent the program from crashing due to invalid user input.
+
+File Handling -
+1. Write user information to a text file. 
+2. Read information from a text file. 
+3. Append new information to an existing file. 
+4. Check whether a file exists. 5. Handle missing files. 
+
+JSON Handling - 
+1. Save a user profile in a JSON file. 
+2. Read user profiles from a JSON file. 
+3. Store a list of users in JSON. 
+4. Add new data to an existing JSON file. 
+5. Update existing records. 
+6. Delete records from a JSON file. 
