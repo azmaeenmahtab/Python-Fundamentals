@@ -139,6 +139,13 @@ def search_ticket():
     ticket = None
 
     ticket_id = input("Enter ticket ID to search: ")
+    ticket_id = ticket_id.strip()
+    if not ticket_id:
+        print("Ticket ID cannot be empty.")
+        return
+    if not ticket_id.startswith("TKT-"):
+        print("Invalid ticket ID format. Ticket ID should start with 'TKT-'.")
+        return
     for tkt in tickets:
             if tkt["ticket_id"] == ticket_id:
                 ticket = tkt
@@ -220,8 +227,19 @@ def update_ticket_status(ticket_id):
     print(f"No ticket found with ID {ticket_id}.")
 
 
-def delete_ticket(ticket_id):
+def delete_ticket(tkt_id):
     tickets = load_tickets()
+
+    ticket_id = tkt_id.strip()
+
+    if not ticket_id:
+        print("Ticket ID cannot be empty.")
+        return
+
+    if not ticket_id.startswith("TKT-"):
+        print("Invalid ticket ID format. Ticket ID should start with 'TKT-'.")
+        return
+
 
     for ticket in tickets:
         if ticket["ticket_id"] == ticket_id:
