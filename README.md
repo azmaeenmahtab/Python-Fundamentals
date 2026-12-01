@@ -52,7 +52,7 @@ None
 Update ticket status:
 ● Open
 ● In Progress
-● Resolved
+● Closed
 
 8. Delete Ticket
 Delete a ticket using its Ticket ID.

@@ -73,9 +73,23 @@ def create_ticket():
     tickets = load_tickets()
 
     ticket = {}
-    customer_name = input("Enter customer name: ")
-    email = input("Enter email: ")
-    description = input("Enter issue description: ")
+    while True:
+        customer_name = input("Enter customer name: ").strip()
+        if customer_name and customer_name.replace(" ", "").isalpha():
+            break
+        print("Invalid name. Please enter a valid name using letters only.")
+
+    while True:
+        email = input("Enter email: ").strip().lower()
+        if " " not in email and email.count("@") == 1 and email.endswith("@gmail.com") and len(email) > len("@gmail.com"):
+            break
+        print("Invalid email. Please enter a valid @gmail.com email address.")
+
+    while True:
+        description = input("Enter issue description: ").strip()
+        if len(description) >= 5:
+            break
+        print("Invalid description. Please enter a proper issue description (at least 5 characters with letters).")
     category = detect_category(description)
     priority = detect_priority(description)
     ticket_id = generate_ticket_id()
