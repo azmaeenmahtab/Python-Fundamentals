@@ -1,5 +1,71 @@
 ## Python Fundamentals Learning Task Tracker
 
+### AI Support Ticket Management System - Project - Completed - 12/01/2026 (AI_Ticket_Mng/day_06.py)
+
+#### How to run the programme 
+command :
+cd ai_ticket_mng 
+python -c "from day_06 import main; main()"
+
+#### What was implemented - Features
+1. Create Ticket
+Users can provide:
+● Customer name
+● Problem description
+● Contact email
+The system will automatically generate:
+● Ticket ID
+● Category
+● Priority
+● Status
+● Creation date
+
+2. Automatic Category Detection - The system will identify categories based on keywords.
+Keywords - Category
+payment, transaction, money = Payment
+login, password, account = Account
+bug, error, crash = Technical
+delivery, shipping, parcel = Delivery
+Other keywords = General
+
+3. Automatic Priority Detection
+Keywords - Priority
+urgent, critical, immediately = High
+issue, problem, error = Medium
+General query = Low
+
+4. View All Tickets
+Display all submitted tickets.
+
+5. Search Ticket
+Search for a ticket using its Ticket ID.
+
+6. Filter Tickets
+Filter tickets by:
+● Category
+● Priority
+● Status
+
+7. Update Ticket
+None
+None
+Update ticket status:
+● Open
+● In Progress
+● Resolved
+
+8. Delete Ticket
+Delete a ticket using its Ticket ID.
+
+9. Ticket Statistics
+Display:
+● Total tickets
+● Open tickets
+● Resolved tickets
+● High-priority tickets
+● Category-wise ticket count
+
+
 ### Day 1 — Python Basics and Data Types - Completed - 11/24/2026 (day_01.py)
 #### Implemented - 
 1. Take a user's name and age and display them. 
